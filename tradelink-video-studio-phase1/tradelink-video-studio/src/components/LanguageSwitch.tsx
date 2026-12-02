@@ -8,6 +8,7 @@ export function LanguageSwitch() {
       <select value={lang} onChange={(e) => setLang(e.target.value as Lang)}>
         <option value="en">{t('lang.en')}</option>
         <option value="am">{t('lang.am')}</option>
+        <option value="so">Soomaali</option>
       </select>
     </label>
   );

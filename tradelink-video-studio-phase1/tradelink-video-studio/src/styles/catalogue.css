@@ -133,3 +133,20 @@
 @keyframes sk { to { background-position: -200% 0; } }
 @media (prefers-reduced-motion: reduce) { .skeleton { animation: none; } }
 .loading-box { display: grid; gap: 12px; padding: 16px 0; max-width: 560px; }
+
+/* Stage D: first-run tour and setup check */
+.tour-dots { display: flex; gap: 0.5rem; flex-wrap: wrap; list-style: none; margin: 0.5rem 0; padding: 0; }
+.tour-dots button { display: flex; align-items: center; gap: 0.4rem; min-height: 44px; padding: 0 0.8rem; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: inherit; font: inherit; cursor: pointer; }
+.tour-dots .on button { border-color: var(--ocean, #0b6bb0); font-weight: 700; }
+.tour-dots .done .tour-n { background: var(--ocean, #0b6bb0); color: #fff; }
+.tour-n { display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; border: 1px solid currentColor; font-size: 0.85rem; }
+.setup-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
+.setup-item { display: flex; gap: 0.9rem; align-items: flex-start; }
+.setup-item h2 { margin: 0 0 0.25rem; font-size: 1.05rem; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.setup-item p { margin: 0 0 0.5rem; overflow-wrap: anywhere; }
+.lvl-mark { flex: none; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; font-weight: 700; background: var(--line); }
+.lvl-tag { font-size: 0.78rem; font-weight: 700; padding: 0.1rem 0.55rem; border-radius: 999px; border: 1px solid currentColor; }
+.lvl-ok .lvl-mark, .lvl-tag.lvl-ok { color: #0b5d34; }
+.lvl-warn .lvl-mark, .lvl-tag.lvl-warn { color: #8a4b00; }
+.lvl-todo .lvl-mark, .lvl-tag.lvl-todo { color: #8a1c1c; }
+.lvl-info .lvl-mark, .lvl-tag.lvl-info { color: #0b4f86; }

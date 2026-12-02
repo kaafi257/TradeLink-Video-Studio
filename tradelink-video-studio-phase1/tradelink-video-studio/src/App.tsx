@@ -19,6 +19,7 @@ import { QuickCreate } from './pages/videos/QuickCreate';
 import { BatchCreate } from './pages/videos/BatchCreate';
 import { VideoEditor } from './pages/videos/VideoEditor';
 import { Settings } from './pages/Settings';
+import { SetupCheck } from './pages/SetupCheck';
 import { AccessDenied } from './pages/AccessDenied';
 import { MfaEnroll } from './pages/MfaEnroll';
 import { MfaChallenge } from './pages/MfaChallenge';
@@ -78,6 +79,7 @@ export function App() {
           <Route path="/videos/batch" element={<BatchCreate />} />
           <Route path="/videos/:id" element={<VideoEditor />} />
           <Route path="/settings" element={<Settings />} />
+          <Route path="/setup" element={<SetupCheck />} />
         </Route>
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
