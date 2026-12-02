@@ -155,7 +155,7 @@ export function Products() {
   );
 }
 
-function Price({ p, lang, t }: { p: Product; lang: 'en' | 'am'; t: (k: MessageKey) => string }) {
+function Price({ p, lang, t }: { p: Product; lang: 'en' | 'am' | 'so'; t: (k: MessageKey) => string }) {
   if (p.retail_price === null) return <span className="muted small">{t('prod.priceNotSet')}</span>;
   if (p.sale_price !== null) return <span className="price"><strong>{formatPrice(p.sale_price, lang)}</strong> <s className="muted small">{formatPrice(p.retail_price, lang)}</s></span>;
   return <span className="price"><strong>{formatPrice(p.retail_price, lang)}</strong></span>;

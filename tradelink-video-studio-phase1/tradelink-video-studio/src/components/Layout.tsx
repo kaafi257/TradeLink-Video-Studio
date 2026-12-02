@@ -4,7 +4,7 @@ import { useI18n } from '../i18n/i18n';
 import { LanguageSwitch } from './LanguageSwitch';
 import { DraftNotice } from './DraftNotice';
 import { ThemeSwitch } from './ThemeSwitch';
-import { IconBox, IconFilm, IconGear, IconHome } from './icons';
+import { IconBox, IconBolt, IconFilm, IconGear, IconHome } from './icons';
 
 export function Layout() {
   const { signOut } = useAuth();
@@ -28,6 +28,10 @@ export function Layout() {
           <NavLink to="/videos">
             <IconFilm />
             <span>{t('nav.videos')}</span>
+          </NavLink>
+          <NavLink to="/setup">
+            <IconBolt />
+            <span>{t('nav.setup')}</span>
           </NavLink>
           <NavLink to="/settings">
             <IconGear />

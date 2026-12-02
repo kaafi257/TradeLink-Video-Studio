@@ -106,6 +106,9 @@ Both are off until you set them in `renderer\.env`. The renderer never downloads
 - `RENDER_QUALITY=high` (default) encodes at CRF 17, preset medium. A 20-second video takes roughly 20–60 seconds on a normal PC. Set `RENDER_QUALITY=fast` in `.env` if renders feel too slow.
 - Needs a normal recent FFmpeg (xfade filter). The "essentials" build from gyan.dev has it. `npm run check` will tell you if it is missing.
 
+## Easiest setup: one double-click (Phase 5 Stage D)
+After the renderer login exists (step 1 below), copy the `renderer` folder to the Windows PC and double-click **`install-renderer.bat`**. It installs Node.js and FFmpeg if missing (asks first), installs the packages, asks for the renderer login once, runs the check and turns on auto-start. Details: docs/PHASE-5-STAGE-D.md. The manual steps below still work.
+
 ## Automatic rendering (Phase 5 Stage C)
 Do this once, after `npm run check` passes:
 1. Open the `renderer` folder in File Explorer.

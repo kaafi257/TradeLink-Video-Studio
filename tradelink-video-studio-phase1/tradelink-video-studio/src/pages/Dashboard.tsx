@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { useI18n } from '../i18n/i18n';
 import { useAuth } from '../lib/auth';
 import { canWriteCatalogue } from '../lib/catalogue';
+import { FirstRunTour } from '../components/FirstRunTour';
 import { IconBolt, IconBox, IconFilm } from '../components/icons';
 
 // Status cards only. No numbers, products or content are invented.
@@ -26,6 +27,7 @@ export function Dashboard() {
           </Link>
         )}
       </section>
+      <FirstRunTour />
       <div className="grid">
         {cards.map((c) => (
           <section key={c.to} className="card tile">
